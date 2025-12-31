@@ -1,0 +1,179 @@
+.editor-wrapper {
+  height: 100vh;            /* Full viewport height */
+  width: 100%;
+  display: flex;
+  flex-direction: column;    /* Editor + button stacked vertically */
+}
+
+.email-editor {
+  flex: 1;                   /* Fill remaining space */
+  width: 100%;
+}
+
+.export-btn {
+  height: 50px;
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.editor-wrapper {
+  padding: 16px;
+  background: #f4f7fb;
+}
+
+/* FORM CONTAINER */
+.user-form {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid #dbe3ef;
+}
+
+/* GRID → 3 columns */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* FIELD */
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1f3a8a; /* Unlayer blue */
+  margin-bottom: 6px;
+}
+
+/* INPUT STYLE */
+.form-field input {
+  height: 38px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #c7d2fe;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.form-field input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* EXPORT BUTTON */
+.export-btn {
+  margin-top: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.export-btn:hover {
+  background: #1e40af;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 900px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.form-field select {
+  height: 38px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #c7d2fe;
+  font-size: 14px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.form-field select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+.placeholder-display {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 10px;
+  font-family: monospace;
+  background: #e3f2fd;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.copy-btn {
+  background: none;
+  border: none;
+  margin-left: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #1565c0;
+}
+
+.copy-btn:hover {
+  color: #0d47a1;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: #e3f2fd;
+  color: #1565c0;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.close-btn:hover {
+  background: #1565c0;
+  color: #ffffff;
+}
+.placeholder-display {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.copy-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.copied-text {
+  color: green;
+  font-size: 12px;
+  font-weight: 600;
+}

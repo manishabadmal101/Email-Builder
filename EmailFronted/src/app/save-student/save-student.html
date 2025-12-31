@@ -1,0 +1,44 @@
+<div class="form-wrapper">
+   <!-- Close / Cut icon -->
+  <button class="close-btn" type="button" (click)="goToList()">×</button>
+
+  <h2>Add Student</h2>
+
+  <form [formGroup]="studentForm" (ngSubmit)="saveStudent()">
+    <div class="form-grid">
+
+      <div class="form-field">
+        <label>First Name</label>
+        <input formControlName="firstName" />
+      </div>
+
+      <div class="form-field">
+        <label>Last Name</label>
+        <input formControlName="lastName" />
+      </div>
+
+      <div class="form-field">
+        <label>Email</label>
+        <input formControlName="emailId" />
+      </div>
+
+      <div class="form-field">
+        <label>Phone</label>
+        <input formControlName="phoneNumber" />
+      </div>
+
+      <div class="form-field">
+        <label>Customer ID</label>
+        <input formControlName="customerId" />
+      </div>
+
+    </div>
+    <br>
+
+   <button class="btn-primary" type="submit">
+  Save Student
+</button>
+
+  </form>
+
+</div>

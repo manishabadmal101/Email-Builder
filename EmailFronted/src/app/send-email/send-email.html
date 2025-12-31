@@ -1,0 +1,56 @@
+<div class="editor-wrapper">
+     <!-- Close / Cut icon -->
+  <button class="close-btn" type="button" (click)="goToList()">×</button>
+
+  <!-- Blue themed form -->
+  <form [formGroup]="userForm" class="user-form">
+    <div class="form-grid">
+
+      <div class="form-field">
+        <label>Template Name</label>
+        <input type="text" formControlName="templateName" />
+      </div>
+
+      <div class="form-field">
+        <label>Subject</label>
+        <input type="email" formControlName="Subject" />
+      </div>
+
+      <div class="form-field">
+        <label>Assign To</label>
+        <input type="text" formControlName="assignTo" />
+      </div>
+<div class="form-field">
+  <label>Variable</label>
+
+  <select
+    formControlName="country"
+    (change)="onVariableChange($event)"
+  >
+    <option value="">Select</option>
+    <option *ngFor="let opt of inputOptions" [value]="opt.value">
+      {{ opt.label }}
+    </option>
+  </select>
+
+  <!-- Show placeholder + copy -->
+  <span *ngIf="selectedVariable" class="placeholder-display">
+    {{ '{{' + selectedVariable + '}}' }}
+    <button type="button" class="copy-btn" (click)="copyPlaceholder()">📋</button>
+    <span *ngIf="copied" class="copied-text">Copied!</span>
+  </span>
+</div>
+
+
+
+    </div>
+  </form>
+
+<div class="editor-wrapper">
+  <email-editor
+    (ready)="onEditorReady()"
+    class="email-editor"
+  ></email-editor>
+
+  <button class="export-btn" (click)="exportHtml()">Export HTML</button>
+</div>
